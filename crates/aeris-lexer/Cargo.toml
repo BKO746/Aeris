@@ -1,0 +1,4 @@
+[package]
+name = "aeris-lexer"
+version.workspace = true
+edition.workspace = true

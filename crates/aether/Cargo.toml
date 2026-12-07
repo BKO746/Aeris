@@ -1,0 +1,13 @@
+[package]
+name = "aether"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "aether"
+path = "src/main.rs"
+
+[dependencies]
+aeris-ast = { path = "../aeris-ast" }
+aeris-lexer = { path = "../aeris-lexer" }
+aeris-parser = { path = "../aeris-parser" }

@@ -1,0 +1,8 @@
+[package]
+name = "aeris-parser"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+aeris-ast = { path = "../aeris-ast" }
+aeris-lexer = { path = "../aeris-lexer" }

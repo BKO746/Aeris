@@ -1,0 +1,15 @@
+[package]
+name = "aeris-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "aeris"
+path = "src/main.rs"
+
+[dependencies]
+aeris-ast = { path = "../aeris-ast" }
+aeris-eval = { path = "../aeris-eval" }
+aeris-lexer = { path = "../aeris-lexer" }
+aeris-parser = { path = "../aeris-parser" }
+aether = { path = "../aether" }

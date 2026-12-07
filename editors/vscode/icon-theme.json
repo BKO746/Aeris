@@ -1,0 +1,10 @@
+{
+  "iconDefinitions": {
+    "_aeris_file": {
+      "iconPath": "../../assets/aeris-icon.svg"
+    }
+  },
+  "languageIds": {
+    "aeris": "_aeris_file"
+  }
+}

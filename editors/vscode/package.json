@@ -1,0 +1,25 @@
+{
+  "name": "aeris-language",
+  "displayName": "Aeris Language Support",
+  "description": "Language support and Ae file icon for Aeris (.ae)",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "aeris",
+        "aliases": ["Aeris", "aeris"],
+        "extensions": [".ae"]
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "aeris-icon-theme",
+        "label": "Aeris File Icon",
+        "path": "./icon-theme.json"
+      }
+    ]
+  }
+}

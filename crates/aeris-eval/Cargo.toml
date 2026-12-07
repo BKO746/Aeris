@@ -1,0 +1,11 @@
+[package]
+name = "aeris-eval"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+aeris-ast = { path = "../aeris-ast" }
+ureq = "3"
+
+[dev-dependencies]
+aeris-parser = { path = "../aeris-parser" }

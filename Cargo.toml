@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/aeris-lexer",
+    "crates/aeris-ast",
+    "crates/aeris-parser",
+    "crates/aeris-eval",
+    "crates/aeris-cli",
+    "crates/aether",
+]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"

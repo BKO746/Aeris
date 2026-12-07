@@ -12,6 +12,6 @@ Aeris is a scripting and systems automation language implemented in Rust and eva
 Clone the repository and install the CLI binary from the workspace:
 
 ```bash
-git clone [https://github.com/BKO746/aeris.git](https://github.com/BKO746/aeris.git)
+git clone [https://github.com/BKO746/Aeris.git](https://github.com/BKO746/Aeris.git)
 cd aeris
 cargo install --path crates/aeris-cli --force
